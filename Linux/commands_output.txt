@@ -1,0 +1,58 @@
+========== HOME DIRECTORY CONTENTS ==========
+total 64
+drwx------ 6 yashh yashh  4096 Nov 29 12:30 .
+drwxr-xr-x 3 root  root   4096 Jul 12 19:21 ..
+-rw------- 1 yashh yashh   489 Nov 23 11:38 .bash_history
+-rw-r--r-- 1 yashh yashh   220 Jul 12 19:21 .bash_logout
+-rw-r--r-- 1 yashh yashh  5578 Jul 12 19:21 .bashrc
+-rw-r--r-- 1 yashh yashh  3526 Jul 12 19:21 .bashrc.original
+drwxr-xr-x 3 yashh yashh  4096 Jul 12 19:21 .config
+drwxr-xr-x 4 yashh yashh  4096 Nov 29 12:33 DeveloperPortfolio
+drwxr-xr-x 3 yashh yashh  4096 Jul 12 19:21 .java
+drwxr-xr-x 5 yashh yashh  4096 Nov 29 12:43 .local
+-rw-r--r-- 1 yashh yashh   807 Jul 12 19:21 .profile
+-rw-r--r-- 1 yashh yashh     0 Jul 12 22:54 .sudo_as_admin_successful
+-rw-r--r-- 1 yashh yashh   336 Jul 12 19:21 .zprofile
+-rw-r--r-- 1 yashh yashh 10882 Jul 12 19:21 .zshrc
+
+========== FIRST 10 PROCESSES ==========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.2  26656 16056 ?        Ss   12:20   0:03 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  12:20   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   12:20   0:00 init-watcher
+root          11  0.0  0.0   3820  2292 hvc0     Sl+  12:20   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          67  0.0  0.2  43572 14624 ?        Ss   12:20   0:00 /usr/lib/systemd/systemd-journald
+root          78  0.0  0.2  39172 13548 ?        Ss   12:20   0:01 /usr/lib/systemd/systemd-udevd
+root         173  0.0  0.0   4312  2872 ?        Ss   12:20   0:00 /usr/sbin/cron -f
+message+     174  0.0  0.0   8512  5024 ?        Ss   12:20   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+polkitd      189  0.0  0.1 382016  9640 ?        Ssl  12:20   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+
+========== DISK USAGE ==========
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.8G     0  2.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            2.8G  4.0K  2.8G   1% /mnt/wsl
+drivers         238G  188G   51G  79% /usr/lib/wsl/drivers
+/dev/sdd       1007G  4.6G  952G   1% /
+none            2.8G  112K  2.8G   1% /mnt/wslg
+none            2.8G     0  2.8G   0% /usr/lib/wsl/lib
+rootfs          2.8G  3.4M  2.8G   1% /init
+none            2.8G     0  2.8G   0% /dev
+none            2.8G  764K  2.8G   1% /run
+none            2.8G     0  2.8G   0% /run/lock
+none            2.8G     0  2.8G   0% /run/shm
+none            2.8G  1.9M  2.8G   1% /mnt/wslg/versions.txt
+none            2.8G  1.9M  2.8G   1% /mnt/wslg/doc
+C:\             238G  188G   51G  79% /mnt/c
+D:\             186G   32G  155G  17% /mnt/d
+E:\             271G   70G  201G  26% /mnt/e
+F:\             460G   67G  393G  15% /mnt/f
+G:\              16G   49M   16G   1% /mnt/g
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           566M   96K  566M   1% /run/user/1000
+
+========== MEMORY USAGE ==========
+               total        used        free      shared  buff/cache   available
+Mem:           5.5Gi       638Mi       4.9Gi       6.2Mi       167Mi       4.9Gi
+Swap:          2.0Gi          0B       2.0Gi
