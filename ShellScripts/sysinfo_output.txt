@@ -1,0 +1,26 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name        : Yashu Yadav
+Roll Number : 2601660041
+Date        : Sun Nov 29 02:00:25 PM IST 2026
+
+========== CPU INFORMATION ==========
+CPU(s):                                  2
+Model name:                              AMD A6-9220 RADEON R4, 5 COMPUTE CORES 2C+3G
+Core(s) per socket:                      2
+Socket(s):                               1
+
+========== MEMORY INFORMATION ==========
+Total Memory : 5.5Gi
+Used Memory  : 447Mi
+
+========== TOP 3 CPU PROCESSES ==========
+    PID COMMAND         %CPU
+      1 systemd          0.0
+    367 bash             0.0
+     78 systemd-udevd    0.0
+
+======================================
+Report generated successfully.
+======================================
