@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashu Yadav | Cybersecurity Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111c30;
+            padding: 75px 20px;
+            text-align: center;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        header h1 {
+            font-size: 42px;
+            color: #38bdf8;
+        }
+
+        header p {
+            color: #cbd5e1;
+            margin-top: 10px;
+        }
+
+        nav {
+            background: #17243a;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            max-width: 950px;
+            margin: auto;
+            padding: 55px 20px;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-size: 27px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #17243a;
+            border: 1px solid #334155;
+            padding: 9px 18px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .skills span:hover {
+            background: #075985;
+            transform: translateY(-3px);
+        }
+
+        .project {
+            background: #111c30;
+            border: 1px solid #26364e;
+            padding: 25px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .project a, .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .project a:hover, .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #111c30;
+            text-align: center;
+            padding: 22px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Yashu Yadav</h1>
+        <p>BCA Cyber Security | K.R. Mangalam University</p>
+        <p>Batch 2026–2029</p>
+        <p>Aspiring Cybersecurity Professional</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a BCA Cyber Security student at K.R. Mangalam University,
+            interested in ethical hacking, networking and Linux.
+            I enjoy learning new technologies, practising cybersecurity
+            concepts and building projects to improve my technical skills.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <span>Python</span>
+            <span>Linux</span>
+            <span>Kali Linux</span>
+            <span>Nmap</span>
+            <span>Wireshark</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Git & GitHub</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>DeveloperPortfolio</h3>
+            <p>
+                A personal technical portfolio containing Linux
+                documentation, shell scripts, API exercises,
+                my technical resume and learning roadmap.
+            </p>
+            <br>
+            <a href="https://github.com/yashurao4550/DeveloperPortfolio"
+               target="_blank">View Project on GitHub →</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>GitHub:
+            <a href="https://github.com/yashurao4550" target="_blank">
+                github.com/yashurao4550
+            </a>
+        </p>
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/yashu-yadav-b6957a3a3/"
+               target="_blank">My LinkedIn Profile</a>
+        </p>
+        <p>Email: yashuyadav276@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Yashu Yadav | Built with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
